@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+#root {
+  height: 100vh;
+}
+.App {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  text-align: center;
+  height: 100%;
+}
+h1 {
+  padding: 1em;
+}
+.box {
+  font-weight: bold;
+  font-size: xx-large;
+}
+span {
+  color: red;
+}

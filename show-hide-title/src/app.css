@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  width: auto;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  background: #733636;
+  background: linear-gradient(
+    90deg,
+    rgba(115, 54, 54, 1) 0%,
+    rgba(22, 110, 179, 1) 100%
+  );
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 2em;
+  border: 2px solid rebeccapurple;
+  border-radius: 1em;
+  background-color: bisque;
+}
+button {
+  background-color: rebeccapurple;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 1em;
+}
+button:hover {
+  cursor: pointer;
+}

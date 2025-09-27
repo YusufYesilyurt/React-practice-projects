@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+#root {
+  height: 100vh;
+}
+.App {
+  padding: 20px;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ff9e59;
+  color: #722ed1;
+}
+h2{
+    padding: 2em;
+}
+h4 {
+  position: absolute;
+  bottom: 1em;
+  right: 1em;
+}
+.bottom {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #722ed1;
+  color: #fff;
+  padding: 1em;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 1000;
+}
+.numbers h3 {
+  margin: 8px 0;
+}

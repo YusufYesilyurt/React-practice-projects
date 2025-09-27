@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  height: 100vh;
+}
+.App {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  transition: background-color 0.3s ease, color 3s ease;
+}
+.box {
+  padding: 3em;
+  border: 3px solid chocolate;
+  border-radius: 1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.dark {
+  background-color: #222;
+  color: white;
+}
+.light {
+  background-color: white;
+  color: black;
+}
+button {
+  margin: 1em;
+  padding: 1em;
+  border: none;
+  background-color: chocolate;
+  border-radius: 0.5em;
+}
